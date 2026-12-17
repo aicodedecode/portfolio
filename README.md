@@ -1,6 +1,6 @@
-# Abhiy Tomar — portfolio
+# Abhit Tomar — portfolio
 
-Personal portfolio of Abhiy Tomar, founder of ProfitAI and MuseaiCodes. Tools, client work and open source, built solo with AI in the loop.
+Personal portfolio of Abhit Tomar, founder of ProfitAI and MuseaiCodes. Tools, client work and open source, built solo with AI in the loop.
 
 **Stack:** plain HTML, CSS and vanilla JS. No build step, no dependencies. Google Fonts is the only external request.
 
