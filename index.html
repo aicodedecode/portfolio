@@ -61,7 +61,8 @@ nav.scrolled{border-bottom-color:var(--line)}
 .nlinks{display:flex;align-items:center;gap:6px}
 .nlinks a{padding:8px 14px;border-radius:10px;font-size:13.5px;color:var(--muted);transition:.2s}
 .nlinks a:hover{color:var(--text);background:var(--panel2)}
-.nlinks a.gh{display:flex;align-items:center;gap:7px;border:1px solid var(--line);color:var(--text)}
+.nlinks a.gh{display:flex;align-items:center;
+  gap:7px;border:1px solid var(--line);color:var(--text)}
 .nlinks a.gh:hover{border-color:var(--line2)}
 @media(max-width:720px){.nlinks a:not(.gh){display:none}}
 
@@ -220,7 +221,7 @@ footer .fl a:hover{color:var(--accent)}
     <a class="btn ghost" href="https://github.com/aicodedecode" target="_blank" rel="noopener">GitHub ↗</a>
   </div>
   <div class="stats reveal">
-    <div class="stat"><div class="n"><span data-count="12">0</span><i>+</i></div><div class="l">Tools shipped</div></div>
+    <div class="stat"><div class="n"><span data-count="13">0</span><i>+</i></div><div class="l">Tools shipped</div></div>
     <div class="stat"><div class="n"><span data-count="2384">0</span></div><div class="l">Agent skills curated</div></div>
     <div class="stat"><div class="n"><span data-count="479">0</span></div><div class="l">GitHub stars</div></div>
   </div>
@@ -430,11 +431,11 @@ footer .fl a:hover{color:var(--accent)}
     </article>
 
     <article class="card reveal" data-cat="util">
-      <div class="chiprow"><span class="icon">In</span><span class="badge soon">Coming soon</span></div>
+      <div class="chiprow"><span class="icon">In</span><span class="badge hot">Live now</span></div>
       <h3>ATom Invoice</h3>
       <p>GST invoices, quotations and receipts for freelancers and small businesses. Ready templates, UPI QR, one-click PDF.</p>
       <div class="tags"><span>GST</span><span>Invoices</span><span>UPI</span></div>
-      <div class="foot"><span class="soon">In the works</span></div>
+      <div class="foot"><a href="https://aicodedecode.github.io/atom-invoice/" target="_blank" rel="noopener">Open tool ↗</a></div>
       <span class="open">↗</span>
     </article>
 
@@ -561,7 +562,7 @@ footer .fl a:hover{color:var(--accent)}
 // marquee content
 var stack=['TypeScript','Next.js 15','React Three Fiber','GSAP','Lenis','Expo','React Native','Python','GitHub Actions','Tailwind','FastAPI','HTML / CSS / JS'];
 var t=document.getElementById('track');
-var html=stack.map(function(s){return '<span>'+s+' <b>·</b></span>'}).join('');
+var html=stack.map(function(s){return '<span>'+s+' <b>·</b> </span>'}).join('');
 t.innerHTML=html+html;
 
 // nav scroll line
@@ -595,5 +596,6 @@ btns.forEach(function(b){b.addEventListener('click',function(){
   cards.forEach(function(c){var show=(f==='all'||c.dataset.cat===f);c.classList.toggle('hide',!show)});
 })});
 </script>
+
 </body>
 </html>
