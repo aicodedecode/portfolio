@@ -3,240 +3,598 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abhit Tomar — builds</title>
-<meta name="description" content="Abhit Tomar. Founder of ProfitAI and MuseaiCodes. I build things that ship: AI tools, study systems, and open-source utilities.">
-<meta property="og:title" content="Abhit Tomar — builds">
-<meta property="og:description" content="AI tools, study systems, and open-source utilities. Founder of ProfitAI and MuseaiCodes.">
+<title>Abhit Tomar — founder & tool builder</title>
+<meta name="description" content="Abhit Tomar builds practical tools with AI: Android apps, agent skill catalogs and web tools. Founder of ProfitAI and MuseaiCodes.">
+<meta property="og:title" content="Abhit Tomar — founder & tool builder">
+<meta property="og:description" content="Practical tools built with AI. Apps, agent skills, web tools. Free to use, no subscriptions.">
 <meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0b0e'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='13' fill='%23e6b450' text-anchor='middle'%3EAT%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0a0b0e;--panel:rgba(255,255,255,.03);--panel2:rgba(255,255,255,.06);--line:rgba(255,255,255,.09);--line2:rgba(230,180,80,.35);--text:#ece9e2;--muted:#9b968b;--dim:#6d6960;--accent:#e6b450;--accent-soft:rgba(230,180,80,.12)}
+:root{
+  --bg:#0a0b0e; --bg2:#0e1013;
+  --panel:rgba(255,255,255,.028);
+  --panel2:rgba(255,255,255,.05);
+  --line:rgba(255,255,255,.085);
+  --line2:rgba(230,180,80,.35);
+  --text:#ece9e2; --muted:#9b968b; --dim:#6d6960;
+  --accent:#e6b450; --accent-soft:rgba(230,180,80,.12);
+  --r:18px;
+}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:'Inter',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
-nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:16px 0;background:rgba(10,11,14,.8);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.logo{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:17px;letter-spacing:.02em;color:var(--text);text-decoration:none}
-.logo em{font-style:normal;color:var(--accent)}
-.nav-links{display:flex;gap:22px}
-.nav-links a{color:var(--muted);text-decoration:none;font-size:13.5px;transition:color .2s}
-.nav-links a:hover{color:var(--text)}
-.hero{padding:88px 0 60px;position:relative;overflow:hidden}
-.hero::before{content:'';position:absolute;top:-200px;left:50%;transform:translateX(-50%);width:700px;height:700px;background:radial-gradient(circle,rgba(230,180,80,.09) 0%,transparent 60%);pointer-events:none}
-.avail{display:inline-flex;align-items:center;gap:8px;font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:var(--panel)}
-.avail i{width:7px;height:7px;border-radius:50%;background:#5cb85c;display:inline-block;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
-h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(38px,6.5vw,68px);line-height:1.05;letter-spacing:-.02em;margin-top:22px;font-weight:700}
-h1 i{font-style:italic;color:var(--accent);font-weight:500}
-.hero p{color:var(--muted);max-width:620px;margin-top:18px;font-size:16px}
-.stats{display:flex;gap:44px;margin-top:42px;flex-wrap:wrap}
-.stat .n{font-family:'Space Grotesk',sans-serif;font-size:40px;font-weight:700;color:var(--text)}
-.stat .n i{font-style:normal;color:var(--accent);font-size:28px}
-.stat .l{font-size:12.5px;color:var(--dim);margin-top:2px}
-.cta{display:flex;gap:14px;margin-top:40px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:12px;font-size:14px;font-weight:500;text-decoration:none;transition:.2s}
-.btn-p{background:var(--accent);color:#161206}
-.btn-p:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(230,180,80,.25)}
-.btn-s{border:1px solid var(--line);color:var(--text)}
-.btn-s:hover{border-color:var(--line2);color:var(--accent)}
-section{padding:70px 0}
-.sec-label{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:14px}
-h2{font-family:'Space Grotesk',sans-serif;font-size:clamp(26px,3.5vw,36px);letter-spacing:-.01em;font-weight:600}
-.filters{display:flex;gap:9px;flex-wrap:wrap;margin:30px 0 26px}
-.filters button{padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--muted);font:inherit;font-size:13px;cursor:pointer;transition:.2s}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:'Inter',system-ui,sans-serif;
+  -webkit-font-smoothing:antialiased; overflow-x:hidden;
+  line-height:1.6;
+}
+::selection{background:rgba(230,180,80,.25)}
+a{color:inherit;text-decoration:none}
+
+/* background */
+.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.bgfx .glow1{position:absolute;width:60vw;height:60vw;top:-25vw;right:-15vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(230,180,80,.075),transparent 62%);filter:blur(30px)}
+.bgfx .glow2{position:absolute;width:45vw;height:45vw;bottom:-18vw;left:-12vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(120,140,160,.05),transparent 60%);filter:blur(24px)}
+.bgfx .grid{position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+  background-size:56px 56px;
+  mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,black 30%,transparent 75%)}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px clamp(20px,5vw,64px);
+  background:rgba(10,11,14,.55);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  border-bottom:1px solid transparent;transition:border-color .3s}
+nav.scrolled{border-bottom-color:var(--line)}
+.brand{display:flex;align-items:center;gap:11px;font-family:'Space Grotesk',sans-serif;font-weight:600}
+.brand .mono{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:var(--panel2);border:1px solid var(--line);
+  font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--accent)}
+.brand span{font-size:15px;letter-spacing:.2px}
+.nlinks{display:flex;align-items:center;gap:6px}
+.nlinks a{padding:8px 14px;border-radius:10px;font-size:13.5px;color:var(--muted);transition:.2s}
+.nlinks a:hover{color:var(--text);background:var(--panel2)}
+.nlinks a.gh{display:flex;align-items:center;
+  gap:7px;border:1px solid var(--line);color:var(--text)}
+.nlinks a.gh:hover{border-color:var(--line2)}
+@media(max-width:720px){.nlinks a:not(.gh){display:none}}
+
+/* hero */
+.wrap{max-width:1160px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+.hero{min-height:96vh;display:flex;flex-direction:column;justify-content:center;padding-top:90px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-family:'JetBrains Mono',monospace;
+  font-size:12px;color:var(--muted);letter-spacing:.4px;
+  border:1px solid var(--line);border-radius:999px;padding:7px 15px;width:max-content;
+  background:var(--panel)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);animation:pulse 2.2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+h1{font-family:'Space Grotesk',sans-serif;font-weight:700;
+  font-size:clamp(46px,9vw,104px);line-height:1.02;letter-spacing:-.03em;margin:26px 0 0}
+h1 .thin{color:var(--dim)}
+.hero p.lead{max-width:640px;font-size:clamp(15.5px,1.6vw,18px);color:var(--muted);margin-top:26px}
+.hero p.lead b{color:var(--text);font-weight:500}
+.ctas{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:12px;
+  font-size:14px;font-weight:500;transition:.22s;cursor:pointer}
+.btn.solid{background:var(--accent);color:#161206}
+.btn.solid:hover{transform:translateY(-2px);box-shadow:0 10px 32px rgba(230,180,80,.22)}
+.btn.ghost{border:1px solid var(--line);color:var(--text);background:var(--panel)}
+.btn.ghost:hover{border-color:var(--line2);transform:translateY(-2px)}
+.stats{display:flex;gap:clamp(24px,5vw,64px);margin-top:60px;flex-wrap:wrap;
+  border-top:1px solid var(--line);padding-top:26px}
+.stat .n{font-family:'Space Grotesk',sans-serif;font-size:clamp(26px,3.4vw,38px);font-weight:700;color:var(--text)}
+.stat .n i{font-style:normal;color:var(--accent)}
+.stat .l{font-size:12.5px;color:var(--dim);margin-top:2px;letter-spacing:.3px}
+
+/* marquee */
+.marq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  padding:15px 0;overflow:hidden;white-space:nowrap;background:var(--panel)}
+.marq .track{display:inline-flex;gap:48px;animation:slide 28s linear infinite}
+.marq span{font-family:'JetBrains Mono',monospace;font-size:12.5px;color:var(--dim);letter-spacing:.6px}
+.marq b{color:var(--accent);font-weight:400}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:clamp(72px,10vw,120px) 0}
+.shead{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:38px}
+.shead h2{font-family:'Space Grotesk',sans-serif;font-size:clamp(30px,4.4vw,46px);
+  font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.shead h2 i{font-style:italic;color:var(--accent);font-weight:500}
+.shead p{color:var(--muted);font-size:14.5px;max-width:420px}
+.kick{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--accent);
+  letter-spacing:1.6px;text-transform:uppercase;margin-bottom:12px;display:block}
+
+/* filter */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:30px}
+.filters button{padding:9px 17px;border-radius:999px;border:1px solid var(--line);
+  background:var(--panel);color:var(--muted);font-size:13px;cursor:pointer;transition:.2s;
+  font-family:'Inter',sans-serif}
 .filters button:hover{color:var(--text);border-color:var(--line2)}
 .filters button.on{background:var(--accent);color:#161206;border-color:var(--accent);font-weight:500}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;transition:.25s;position:relative;display:flex;flex-direction:column}
-.card:hover{border-color:rgba(230,180,80,.28);background:var(--panel2);transform:translateY(-2px)}
-.chiprow{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
-.icon{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;background:var(--panel2);border:1px solid var(--line);font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--accent)}
-.badge{font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.8px;padding:4px 10px;border-radius:999px;text-transform:uppercase}
-.badge.hot{background:rgba(92,184,92,.14);color:#7ddc8a;border:1px solid rgba(92,184,92,.3)}
-.badge.soon{background:var(--panel2);color:var(--dim);border:1px solid var(--line)}
-.card h3{font-family:'Space Grotesk',sans-serif;font-size:16.5px;font-weight:600;margin-bottom:6px}
-.card p{font-size:13px;color:var(--muted);margin-bottom:14px}
-.tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
-.tags span{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--dim);border:1px solid var(--line);border-radius:6px;padding:3px 8px}
-.foot{margin-top:auto;font-size:13px}
-.foot a{color:var(--accent);text-decoration:none}
-.foot a:hover{text-decoration:underline}
-.foot .soon{color:var(--dim)}
-.open{position:absolute;top:20px;right:20px;color:var(--dim);font-size:14px}
-.card:hover .open{color:var(--accent)}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.about-card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px}
-.about-card h4{font-family:'Space Grotesk',sans-serif;font-size:15px;color:var(--accent);margin-bottom:8px}
-.about-card p{font-size:13.5px;color:var(--muted)}
-.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:30px}
-.contact-card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;text-decoration:none;transition:.2s;display:block}
-.contact-card:hover{border-color:var(--line2);background:var(--panel2)}
-.contact-card .k{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:1.4px;color:var(--dim);text-transform:uppercase;margin-bottom:8px}
-.contact-card .v{font-size:14px;color:var(--text)}
-.contact-card .v span{color:var(--muted)}
-footer{border-top:1px solid var(--line);padding:34px 0 46px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--dim)}
-footer a{color:var(--muted)}footer a:hover{color:var(--accent)}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+
+/* suite divider */
+.suite{display:flex;align-items:baseline;gap:14px;margin:34px 0 16px;
+  padding-bottom:12px;border-bottom:1px solid var(--line)}
+.suite span{font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:700;
+  color:var(--accent);letter-spacing:.02em}
+.suite i{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:11px;
+  color:var(--dim);letter-spacing:.8px}
+
+/* tool grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  padding:24px;transition:transform .25s,border-color .25s,background .25s;overflow:hidden}
+.card::before{content:'';position:absolute;inset:0;border-radius:var(--r);pointer-events:none;
+  background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(230,180,80,.09),transparent 42%);
+  opacity:0;transition:opacity .3s}
+.card:hover{transform:translateY(-4px);border-color:rgba(230,180,80,.28);background:var(--panel2)}
+.card:hover::before{opacity:1}
+.card.hide{display:none}
+.chiprow{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+.icon{width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+  background:var(--accent-soft);border:1px solid rgba(230,180,80,.22);
+  font-family:'JetBrains Mono',monospace;font-size:13px;color:var(--accent);font-weight:500}
+.badge{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:.5px;
+  color:var(--muted);border:1px solid var(--line);padding:4px 10px;border-radius:999px;
+  background:var(--panel)}
+.badge.hot{color:var(--accent);border-color:rgba(230,180,80,.3)}
+.badge.soon{color:var(--dim)}
+.card h3{font-family:'Space Grotesk',sans-serif;font-size:17.5px;font-weight:600;margin-bottom:7px}
+.card p{font-size:13.5px;color:var(--muted);min-height:62px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0 0}
+.tags span{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--dim);
+  border:1px solid var(--line);padding:4px 10px;border-radius:7px}
+.open{position:absolute;bottom:20px;right:22px;font-size:12.5px;color:var(--accent);
+  opacity:0;transform:translateX(-6px);transition:.25s}
+.card:hover .open{opacity:1;transform:none}
+.card .foot{display:flex;justify-content:space-between;align-items:center;margin-top:18px}
+.card .foot a{font-size:12.5px;color:var(--text);display:inline-flex;gap:6px;align-items:center;
+  border-bottom:1px solid transparent;transition:.2s}
+.card .foot a:hover{color:var(--accent)}
+.card .foot .soon{font-size:12px;color:var(--dim)}
+
+/* work rows */
+.work{display:flex;flex-direction:column;gap:14px}
+.wrow{display:grid;grid-template-columns:80px 1fr auto;gap:22px;align-items:center;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:24px 26px;
+  transition:.25s}
+.wrow:hover{transform:translateX(6px);border-color:rgba(230,180,80,.28);background:var(--panel2)}
+.wrow .no{font-family:'JetBrains Mono',monospace;color:var(--dim);font-size:13px}
+.wrow h3{font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:600}
+.wrow p{font-size:13.5px;color:var(--muted);margin-top:4px;max-width:640px}
+.wrow .stack{font-family:'JetBrains Mono',monospace;font-size:10.5px;color:var(--dim);margin-top:10px;display:block}
+.wrow a{font-size:13px;color:var(--accent);white-space:nowrap;border-bottom:1px solid rgba(230,180,80,.3)}
+@media(max-width:680px){.wrow{grid-template-columns:1fr}.wrow .no{display:none}}
+
+/* about */
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(30px,6vw,80px);align-items:start}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+.about .big{font-family:'Space Grotesk',sans-serif;font-size:clamp(21px,2.6vw,28px);
+  line-height:1.45;font-weight:500;letter-spacing:-.01em}
+.about .big b{color:var(--accent);font-weight:500}
+.about .rest{color:var(--muted);font-size:14.5px;margin-top:22px;max-width:560px}
+.facts{border:1px solid var(--line);border-radius:var(--r);background:var(--panel);overflow:hidden}
+.facts div{display:flex;justify-content:space-between;padding:15px 22px;border-bottom:1px solid var(--line);
+  font-size:13.5px}
+.facts div:last-child{border-bottom:0}
+.facts dt{color:var(--dim)}
+.facts dd{color:var(--text);text-align:right}
+.facts dd a:hover{color:var(--accent)}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:34px 0 44px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+footer .f{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--dim)}
+footer .fl{display:flex;gap:20px;font-size:13px;color:var(--muted)}
+footer .fl a:hover{color:var(--accent)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s cubic-bezier(.2,.6,.2,1),transform .7s cubic-bezier(.2,.6,.2,1)}
 .reveal.in{opacity:1;transform:none}
-@media(max-width:720px){.split{grid-template-columns:1fr}.nav-links{display:none}.stats{gap:28px}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.marq .track{animation:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<nav>
-  <a class="logo" href="#top">abhit<em>.</em>builds</a>
-  <div class="nav-links">
-    <a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
+<div class="bgfx"><div class="glow1"></div><div class="glow2"></div><div class="grid"></div></div>
+
+<nav id="nav">
+  <a class="brand" href="#top"><span class="mono">AT</span><span>Abhit Tomar</span></a>
+  <div class="nlinks">
+    <a href="#tools">Tools</a><a href="#work">Work</a><a href="#about">About</a>
+    <a class="gh" href="https://github.com/aicodedecode" target="_blank" rel="noopener">GitHub ↗</a>
   </div>
 </nav>
 
-<div class="hero" id="top">
-  <span class="avail"><i></i>Open to work & collaboration</span>
-  <h1>Things I build,<br><i>shipped.</i></h1>
-  <p>Founder of ProfitAI and MuseaiCodes. I work across AI tooling, data systems and product, and I ship in public: every tool below is live and free to use.</p>
-  <div class="stats">
+<header class="hero wrap" id="top">
+  <span class="eyebrow reveal"><span class="dot"></span>Delhi, India · founder & indie builder</span>
+  <h1 class="reveal">Tools that ship,<br><span class="thin">not slides.</span></h1>
+  <p class="lead reveal">I'm <b>Abhit Tomar</b> — founder of <b>ProfitAI</b> and <b>MuseaiCodes</b>. I design and build complete products solo with AI in the loop: Android apps, agent-skill catalogs and web tools. Free to use, no subscriptions, no signup walls.</p>
+  <div class="ctas reveal">
+    <a class="btn solid" href="#tools">Browse the tools</a>
+    <a class="btn ghost" href="https://github.com/aicodedecode" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+  <div class="stats reveal">
     <div class="stat"><div class="n"><span data-count="15">0</span><i>+</i></div><div class="l">Tools shipped</div></div>
-    <div class="stat"><div class="n"><span data-count="7800">0</span><i>+</i></div><div class="l">Community members</div></div>
-    <div class="stat"><div class="n"><span data-count="22">0</span></div><div class="l">Repos on GitHub</div></div>
+    <div class="stat"><div class="n"><span data-count="2384">0</span></div><div class="l">Agent skills curated</div></div>
+    <div class="stat"><div class="n"><span data-count="479">0</span></div><div class="l">GitHub stars</div></div>
   </div>
-  <div class="cta">
-    <a class="btn btn-p" href="#work">See the work</a>
-    <a class="btn btn-s" href="https://github.com/aicodedecode" target="_blank" rel="noopener">GitHub ↗</a>
-  </div>
-</div>
+</header>
 
-<section id="work">
-  <div class="sec-label">Selected work</div>
-  <h2>Shipped and live</h2>
-  <div class="filters" id="filters"></div>
-  <div class="grid" id="grid"></div>
+<div class="marq"><div class="track" id="track"></div></div>
+
+<section id="tools" class="wrap">
+  <span class="kick reveal">01 — The library</span>
+  <div class="shead">
+    <h2 class="reveal">Things I've built<br><i>with AI.</i></h2>
+    <p class="reveal">Free, practical tools that solve everyday problems. Shipped ones link out live; the next wave builds under ATom.</p>
+  </div>
+  <div class="filters reveal">
+    <button class="on" data-f="all">All tools</button>
+    <button data-f="apps">Apps</button>
+    <button data-f="ai">AI & skills</button>
+    <button data-f="web">Web platforms</button>
+    <button data-f="util">Utilities</button>
+  </div>
+  <div class="grid" id="tgrid">
+
+    <article class="card reveal" data-cat="apps">
+      <div class="chiprow"><span class="icon">Df</span><span class="badge">Play Store</span></div>
+      <h3>Dayfolio</h3>
+      <p>Offline-first daily planner for Android. Plans the day, logs habits and notes, works with no network and no account.</p>
+      <div class="tags"><span>Android</span><span>Offline-first</span><span>Planner</span></div>
+      <div class="foot"><a href="https://play.google.com/store/apps/details?id=com.profitai.dayfolios" target="_blank" rel="noopener">Open on Play ↗</a></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="web">
+      <div class="chiprow"><span class="icon">Ep</span><span class="badge hot">Free · OCR</span></div>
+      <h3>EditPDF</h3>
+      <p>Edit PDFs online, free. Change text and edit scanned PDFs with built-in OCR, right in the browser.</p>
+      <div class="tags"><span>PDF</span><span>OCR</span><span>Free</span></div>
+      <div class="foot"><a href="https://editpdf.profitai.in" target="_blank" rel="noopener">Open tool ↗</a></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="ai">
+      <div class="chiprow"><span class="icon">Ms</span><span class="badge hot">479 ★</span></div>
+      <h3>awesome-muse-skills</h3>
+      <p>Community catalog of 2,384 agent skills for Meta's Muse assistant. Curated, safety-reviewed and free for any agent.</p>
+      <div class="tags"><span>Agent skills</span><span>Open source</span><span>85 forks</span></div>
+      <div class="foot"><a href="https://github.com/aicodedecode/awesome-muse-skills" target="_blank" rel="noopener">View on GitHub ↗</a></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="web">
+      <div class="chiprow"><span class="icon">sC</span><span class="badge">Next.js</span></div>
+      <h3>solveCV</h3>
+      <p>Free AI tools and a live job board for job seekers. Built clean-room on Next.js 15.</p>
+      <div class="tags"><span>Job board</span><span>AI tools</span><span>Free</span></div>
+      <div class="foot"><a href="https://github.com/aicodedecode/solvecv" target="_blank" rel="noopener">View on GitHub ↗</a></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="web">
+      <div class="chiprow"><span class="icon">Cs</span><span class="badge">Client-side</span></div>
+      <h3>cardshot</h3>
+      <p>Turn any link into a branded social card. 100% client-side editor with a free GitHub Actions screenshot pipeline. No API keys.</p>
+      <div class="tags"><span>OG images</span><span>Zero cost</span><span>CI pipeline</span></div>
+      <div class="foot"><a href="https://github.com/aicodedecode/cardshot" target="_blank" rel="noopener">View on GitHub ↗</a></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="apps">
+      <div class="chiprow"><span class="icon">mh</span><span class="badge">Private</span></div>
+      <h3>fo-mhealth</h3>
+      <p>Private mental wellness companion. Encrypted mood tracking, journaling and guided exercises. No account, no server.</p>
+      <div class="tags"><span>Encrypted</span><span>Offline</span><span>Wellness</span></div>
+      <div class="foot"><a href="https://github.com/aicodedecode/fo-mhealth" target="_blank" rel="noopener">View on GitHub ↗</a></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="apps">
+      <div class="chiprow"><span class="icon">Mn</span><span class="badge">In development</span></div>
+      <h3>Metro NCR Navigator</h3>
+      <p>Route navigator for the Delhi Metro network, built for Android with live fare and timing logic.</p>
+      <div class="tags"><span>Expo</span><span>React Native</span><span>Transit</span></div>
+      <div class="foot"><span class="soon">Play Store release in progress</span></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="apps">
+      <div class="chiprow"><span class="icon">Wm</span><span class="badge">In development</span></div>
+      <h3>Wallmorph</h3>
+      <p>Live wallpaper engine for Android with dynamic, animated backgrounds rendered on device.</p>
+      <div class="tags"><span>Android</span><span>Wallpapers</span><span>Rendering</span></div>
+      <div class="foot"><span class="soon">Repo coming soon</span></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="ai">
+      <div class="chiprow"><span class="icon">Mc</span><span class="badge">Live</span></div>
+      <h3>MuseaiCodes</h3>
+      <p>Hub for Muse agent skills, tools and resources, paired with the open skills catalog.</p>
+      <div class="tags"><span>AI</span><span>Resources</span><span>Hub</span></div>
+      <div class="foot"><a href="https://museaicodes.com" target="_blank" rel="noopener">Visit site ↗</a></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="web">
+      <div class="chiprow"><span class="icon">PA</span><span class="badge">Live</span></div>
+      <h3>ProfitAI</h3>
+      <p>My product company. Home of Dayfolio and the tools that ship under it.</p>
+      <div class="tags"><span>Company</span><span>Products</span></div>
+      <div class="foot"><a href="https://profitai.in" target="_blank" rel="noopener">Visit site ↗</a></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="web">
+      <div class="chiprow"><span class="icon">Lt</span><span class="badge">Open source</span></div>
+      <h3>India Legal Templates</h3>
+      <p>Ready-to-use Indian legal document templates, free to copy and adapt.</p>
+      <div class="tags"><span>Legal</span><span>Templates</span><span>CC0</span></div>
+      <div class="foot"><a href="https://github.com/aicodedecode/legal-templates-india" target="_blank" rel="noopener">View on GitHub ↗</a></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="ai">
+      <div class="chiprow"><span class="icon">Fo</span><span class="badge">Fun</span></div>
+      <h3>fo-office</h3>
+      <p>Live office dashboard for Fo, my AI assistant: floors per project, bots per task, live status from a private feed.</p>
+      <div class="tags"><span>Dashboard</span><span>Realtime</span></div>
+      <div class="foot"><a href="https://github.com/aicodedecode/fo-office" target="_blank" rel="noopener">View on GitHub ↗</a></div>
+      <span class="open">↗</span>
+    </article>
+
+  </div>
+
+  <div class="suite reveal"><span>ATom Tools</span><i>powered by profitai.in</i></div>
+
+  <div class="grid" id="tgrid2">
+
+    <article class="card reveal" data-cat="util">
+      <div class="chiprow"><span class="icon">Pp</span><span class="badge soon">Coming soon</span></div>
+      <h3>ATom Photos</h3>
+      <p>Passport photos from home. AI swaps the background, sizes your face to official rules and hands you a print-ready sheet.</p>
+      <div class="tags"><span>Photos</span><span>AI</span><span>Print</span></div>
+      <div class="foot"><span class="soon">In the works</span></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="util">
+      <div class="chiprow"><span class="icon">Id</span><span class="badge soon">Coming soon</span></div>
+      <h3>ATom ID</h3>
+      <p>Bulk school ID cards straight from a spreadsheet. Photos auto-match, templates are ready-made, output is print-ready.</p>
+      <div class="tags"><span>ID cards</span><span>Bulk</span><span>Excel</span></div>
+      <div class="foot"><span class="soon">In the works</span></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="ai">
+      <div class="chiprow"><span class="icon">Rs</span><span class="badge soon">Coming soon</span></div>
+      <h3>ATom Resume</h3>
+      <p>Build an ATS-friendly resume with AI, matched to any job description. Cover letters included, PDF and DOCX export, free.</p>
+      <div class="tags"><span>Resume</span><span>ATS</span><span>AI</span></div>
+      <div class="foot"><span class="soon">In the works</span></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="util">
+      <div class="chiprow"><span class="icon">Dc</span><span class="badge soon">Coming soon</span></div>
+      <h3>ATom Captions</h3>
+      <p>Animated, Reels-style captions in Hindi, Hinglish and 12 more Indian languages. Runs in the browser; your video never leaves your device.</p>
+      <div class="tags"><span>Captions</span><span>Reels</span><span>On-device</span></div>
+      <div class="foot"><span class="soon">In the works</span></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="ai">
+      <div class="chiprow"><span class="icon">Cf</span><span class="badge soon">Coming soon</span></div>
+      <h3>ATom Clips</h3>
+      <p>Turn podcasts and long videos into vertical Shorts. AI finds the best moments, follows the speaker and adds Hinglish captions.</p>
+      <div class="tags"><span>Video</span><span>Shorts</span><span>AI</span></div>
+      <div class="foot"><span class="soon">In the works</span></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="util">
+      <div class="chiprow"><span class="icon">Fp</span><span class="badge soon">Coming soon</span></div>
+      <h3>ATom Fonts</h3>
+      <p>Explore Google Fonts, build pairings that work, and design typographic posters. Export PNG, SVG, PDF or ready CSS.</p>
+      <div class="tags"><span>Fonts</span><span>Design</span><span>Export</span></div>
+      <div class="foot"><span class="soon">In the works</span></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="util">
+      <div class="chiprow"><span class="icon">Ct</span><span class="badge soon">Coming soon</span></div>
+      <h3>ATom Screen</h3>
+      <p>Screen recorder with webcam and mic. Trim, zoom, switch views, annotate and export MP4 or GIF. Recordings stay on your device.</p>
+      <div class="tags"><span>Recorder</span><span>Editor</span><span>MP4 / GIF</span></div>
+      <div class="foot"><span class="soon">In the works</span></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="util">
+      <div class="chiprow"><span class="icon">Ps</span><span class="badge soon">Coming soon</span></div>
+      <h3>ATom Profile</h3>
+      <p>Turn a selfie into a polished profile picture for any platform. 40+ editable templates and an on-device background remover.</p>
+      <div class="tags"><span>Photos</span><span>Templates</span><span>Free</span></div>
+      <div class="foot"><span class="soon">In the works</span></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="util">
+      <div class="chiprow"><span class="icon">In</span><span class="badge hot">Live now</span></div>
+      <h3>ATom Invoice</h3>
+      <p>GST invoices, quotations and receipts for freelancers and small businesses. Ready templates, UPI QR, one-click PDF.</p>
+      <div class="tags"><span>GST</span><span>Invoices</span><span>UPI</span></div>
+      <div class="foot"><a href="https://aicodedecode.github.io/atom-invoice/" target="_blank" rel="noopener">Open tool ↗</a></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="ai">
+      <div class="chiprow"><span class="icon">Pv</span><span class="badge hot">Live now</span></div>
+      <h3>ATom Prompts</h3>
+      <p>A free library of 22 prompts, rewritten for each tool: ChatGPT, Claude, Gemini, Midjourney, Veo and more. Copy, fill the [BRACKETS], ship.</p>
+      <div class="tags"><span>Prompts</span><span>AI</span><span>Free</span></div>
+      <div class="foot"><a href="https://aicodedecode.github.io/atom-prompts/" target="_blank" rel="noopener">Open tool ↗</a></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="util">
+      <div class="chiprow"><span class="icon">Rc</span><span class="badge soon">Coming soon</span></div>
+      <h3>ATom Cover</h3>
+      <p>On-device AI picks a Reel's best frames and turns them into scroll-stopping covers. 12 templates, background remover, photo editor.</p>
+      <div class="tags"><span>Reels</span><span>Covers</span><span>On-device</span></div>
+      <div class="foot"><span class="soon">In the works</span></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="util">
+      <div class="chiprow"><span class="icon">Rt</span><span class="badge soon">Coming soon</span></div>
+      <h3>ATom Rate</h3>
+      <p>Know what to charge for a brand deal. A fair price for any Instagram or YouTube collaboration in 2 minutes, media kit templates included.</p>
+      <div class="tags"><span>Creators</span><span>Pricing</span><span>Media kit</span></div>
+      <div class="foot"><span class="soon">In the works</span></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="util">
+      <div class="chiprow"><span class="icon">Bs</span><span class="badge hot">Live now</span></div>
+      <h3>ATom Split</h3>
+      <p>Split any trip or party bill. See who owes whom in the fewest payments, settle over UPI, chase the group on WhatsApp.</p>
+      <div class="tags"><span>Bills</span><span>UPI</span><span>WhatsApp</span></div>
+      <div class="foot"><a href="https://aicodedecode.github.io/atom-split/" target="_blank" rel="noopener">Open tool ↗</a></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="util">
+      <div class="chiprow"><span class="icon">Hf</span><span class="badge soon">Coming soon</span></div>
+      <h3>ATom Script</h3>
+      <p>Turn your handwriting into a real font. Print one sheet, write each letter, click a photo and download your own .ttf.</p>
+      <div class="tags"><span>Fonts</span><span>Handwriting</span><span>.ttf</span></div>
+      <div class="foot"><span class="soon">In the works</span></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="util">
+      <div class="chiprow"><span class="icon">Pr</span><span class="badge soon">Coming soon</span></div>
+      <h3>ATom Print</h3>
+      <p>Aadhaar, PAN or voter ID, front and back on one A4 page at true card size. Photos auto-crop and straighten. Built for xerox shops.</p>
+      <div class="tags"><span>Print</span><span>ID cards</span><span>A4</span></div>
+      <div class="foot"><span class="soon">In the works</span></div>
+      <span class="open">↗</span>
+    </article>
+
+    <article class="card reveal" data-cat="ai">
+      <div class="chiprow"><span class="icon">Ss</span><span class="badge soon">Coming soon</span></div>
+      <h3>ATom Skills</h3>
+      <p>Claude skills and trusted open-source tools for video editing in one shelf. Sorted by level, with ready packs for reels and YouTube.</p>
+      <div class="tags"><span>Claude</span><span>Skills</span><span>Video</span></div>
+      <div class="foot"><span class="soon">In the works</span></div>
+      <span class="open">↗</span>
+    </article>
+
+  </div>
 </section>
 
-<section id="about">
-  <div class="sec-label">About</div>
-  <h2>How I work</h2>
-  <div class="split" style="margin-top:30px">
-    <div class="about-card">
-      <h4>Build in public</h4>
-      <p>Every tool I ship is free and live. If it can't be used today, it doesn't go on this page. The stack changes per problem: Next.js and React for the web, Python and APIs for the back end, native Android when it needs to live on a phone.</p>
+<section id="work" class="wrap" style="padding-top:0">
+  <span class="kick reveal">02 — Shipped for clients</span>
+  <div class="shead">
+    <h2 class="reveal">Client & product<br><i>work.</i></h2>
+    <p class="reveal">Sites and pipelines shipped for real users, from design to deploy.</p>
+  </div>
+  <div class="work">
+    <div class="wrow reveal">
+      <span class="no">/01</span>
+      <div><h3>Gnuts</h3><p>Scroll-driven farm-to-jar one-pager for a peanut butter producer in Meerut.</p><span class="stack">Next.js 15 · React Three Fiber · GSAP ScrollTrigger · Lenis</span></div>
+      <a href="https://github.com/aicodedecode/gnuts" target="_blank" rel="noopener">View ↗</a>
     </div>
-    <div class="about-card">
-      <h4>Background</h4>
-      <p>MSc in Informatics, based in Delhi. I run ProfitAI (product tools) and MuseaiCodes (AI-assisted builds), and I maintain an active open-source footprint on GitHub. Currently open to full-time roles and collaboration.</p>
+    <div class="wrow reveal">
+      <span class="no">/02</span>
+      <div><h3>Ganga Jewellers</h3><p>Web app with live gold rates and WhatsApp low-point price alerts, on GitHub Pages with an Actions alert cron.</p><span class="stack">Static site · GitHub Actions · WhatsApp alerts</span></div>
+      <a href="https://github.com/aicodedecode/ganga-jewellers" target="_blank" rel="noopener">View ↗</a>
     </div>
   </div>
 </section>
 
-<section id="contact">
-  <div class="sec-label">Contact</div>
-  <h2>Reach me</h2>
-  <div class="contact-grid">
-    <a class="contact-card" href="https://github.com/aicodedecode" target="_blank" rel="noopener">
-      <div class="k">GitHub</div><div class="v">@aicodedecode</div>
-    </a>
-    <a class="contact-card" href="https://www.linkedin.com/in/abhit-tomar-146a23290" target="_blank" rel="noopener">
-      <div class="k">LinkedIn</div><div class="v">Abhit Tomar</div>
-    </a>
-    <a class="contact-card" href="mailto:abhittomar.du@gmail.com">
-      <div class="k">Email</div><div class="v">abhittomar.du@gmail.com</div>
-    </a>
-    <a class="contact-card" href="https://museaicodes.com" target="_blank" rel="noopener">
-      <div class="k">MuseaiCodes</div><div class="v"><span>AI-assisted builds</span></div>
-    </a>
+<section id="about" class="wrap" style="padding-top:0">
+  <span class="kick reveal">03 — About</span>
+  <div class="about">
+    <div class="reveal">
+      <p class="big">I build the whole thing myself: the app, the site, the scraper, the pipeline that keeps it all running.</p>
+      <p class="rest">Based in Delhi with an MSc in Informatics. I run ProfitAI and MuseaiCodes, and ship most of my tools solo with AI in the loop: Next.js and React Native frontends, Python scrapers, GitHub Actions pipelines. I like tools that run client-side, cost nothing to use and respect privacy. Open to work and collaboration.</p>
+      <div class="ctas" style="margin-top:28px">
+        <a class="btn solid" href="mailto:abhittomar.du@gmail.com">Email me</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/abhit-tomar-146a23290" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </div>
+    <dl class="facts reveal">
+      <div><dt>Location</dt><dd>Delhi, India</dd></div>
+      <div><dt>Education</dt><dd>MSc, Informatics</dd></div>
+      <div><dt>Companies</dt><dd>ProfitAI · MuseaiCodes</dd></div>
+      <div><dt>GitHub</dt><dd><a href="https://github.com/aicodedecode" target="_blank" rel="noopener">@aicodedecode</a></dd></div>
+      <div><dt>Open to</dt><dd>Work & collaboration</dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:abhittomar.du@gmail.com">abhittomar.du@gmail.com</a></dd></div>
+    </dl>
   </div>
 </section>
 
 <footer>
-  <span>© 2026 Abhit Tomar</span>
-  <span>Built by hand. <a href="https://github.com/aicodedecode/portfolio" target="_blank" rel="noopener">Source ↗</a></span>
+  <div class="wrap">
+    <span class="f">© 2026 Abhit Tomar</span>
+    <div class="fl">
+      <a href="https://github.com/aicodedecode" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/abhit-tomar-146a23290" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:abhittomar.du@gmail.com">Email</a>
+    </div>
+  </div>
 </footer>
-</div>
 
 <script>
-var TOOLS=[
-{c:'ai',t:'EditPDF',d:'Free online PDF editor with OCR: edit text, sign, annotate and convert PDFs in the browser.',tags:['PDF','OCR','Web'],live:'https://editpdf.profitai.in/'},
-{c:'ai',t:'ATom Invoice',d:'Free GST invoicing tool: tax invoice, quotation, receipt; CGST+SGST or IGST, per-slab summary, amount in words, UPI scan-to-pay QR, A4 PDF, themes.',tags:['GST','Invoicing','Free'],live:'https://aicodedecode.github.io/atom-invoice/'},
-{c:'ai',t:'ATom Split',d:'Split any group bill in seconds: uneven amounts, shares and percentages, settle-up plan with the fewest transfers. Runs fully in your browser.',tags:['Bills','Split','Free'],live:'https://aicodedecode.github.io/atom-split/'},
-{c:'ai',t:'ATom Prompts',d:'A free library of 22 prompts, rewritten for each tool: ChatGPT, Claude, Gemini, Midjourney, Veo and more. Copy, fill the [BRACKETS], ship.',tags:['Prompts','AI','Free'],live:'https://aicodedecode.github.io/atom-prompts/'},
-{c:'web',t:'Metro NCR Navigator',d:'Delhi Metro journey planner with fares, routes and interchange guidance for the NCR network.',tags:['Maps','Transit','Web'],live:'https://aicodedecode.github.io/delhi-metro-navigator/'},
-{c:'web',t:'India Legal Templates',d:'Plain-language legal document templates for common Indian needs: rent agreements, NDAs, affidavits and more.',tags:['Legal','Templates','Free'],live:'https://aicodedecode.github.io/legal-templates-india/'},
-{c:'web',t:'ProfitAI',d:'Product tools company. ProfitAI builds practical software for real workflows.',tags:['Company','Product'],live:'https://profitai.in/'},
-{c:'web',t:'MuseaiCodes',d:'AI-assisted development studio: modern, fast sites and tools built with AI in the loop.',tags:['Studio','AI'],live:'https://museaicodes.com/'},
-{c:'web',t:'Dayfolio',d:'A daily journal and mood tracker on Android. Log your day in seconds, see patterns over time.',tags:['Android','Journal','App'],live:'https://play.google.com/store/apps/details?id=com.profitai.dayfolios'},
-{c:'web',t:'solveCV',d:'CV and resume builder focused on clean, ATS-friendly output.',tags:['Career','Tool'],live:'https://aicodedecode.github.io/solvecv/'},
-{c:'oss',t:'awesome-muse-skills',d:'A curated, open list of reusable AI agent skills: research, drafting, data work and more.',tags:['Open source','AI'],live:'https://github.com/aicodedecode/awesome-muse-skills'},
-{c:'oss',t:'cardshot',d:'Quick, shareable digital business cards.',tags:['Open source','Web'],live:'https://github.com/aicodedecode/cardshot'},
-{c:'oss',t:'fo-mhealth',d:'Health data toolkit built as open source.',tags:['Open source','Health'],live:'https://github.com/aicodedecode/fo-mhealth'},
-{c:'oss',t:'Wallmorph',d:'Android live wallpaper engine: dynamic, battery-aware wallpapers. Apache-2.0.',tags:['Android','Open source'],live:'https://github.com/aicodedecode/Wallmorph'},
-{c:'web',t:'RaahUPSC',d:'Exam-prep platform: daily current affairs, PYQ dashboards and a 7,800-member study community.',tags:['EdTech','Community'],live:'https://raahupsc.com/'}
-];
+// marquee content
+var stack=['TypeScript','Next.js 15','React Three Fiber','GSAP','Lenis','Expo','React Native','Python','GitHub Actions','Tailwind','FastAPI','HTML / CSS / JS'];
+var t=document.getElementById('track');
+var html=stack.map(function(s){return '<span>'+s+' <b>·</b> </span>'}).join('');
+t.innerHTML=html+html;
 
-var CATS=[['all','All'],['ai','AI & Tools'],['web','Web & Apps'],['oss','Open source']];
-var cur='all';
-var fl=document.getElementById('filters');
-fl.innerHTML=CATS.map(function(c){return '<button data-c="'+c[0]+'"'+(c[0]==='all'?' class="on"':'')+'>'+c[1]+'</button>'}).join('');
-fl.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;cur=b.dataset.c;
-  fl.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');render()});
+// nav scroll line
+var nav=document.getElementById('nav');
+addEventListener('scroll',function(){nav.classList.toggle('scrolled',scrollY>24)},{passive:true});
 
-function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
-function render(){
-  var g=document.getElementById('grid');g.innerHTML='';
-  TOOLS.forEach(function(t){
-    if(cur!=='all'&&t.c!==cur)return;
-    var el=document.createElement('article');el.className='card reveal';
-    var chips=t.tags.map(function(x){return '<span>'+esc(x)+'</span>'}).join('');
-    el.innerHTML='<div class="chiprow"><span class="icon">'+t.t.charAt(0)+'</span><span class="badge hot">Live now</span></div>'
-      +'<h3>'+esc(t.t)+'</h3><p>'+esc(t.d)+'</p>'
-      +'<div class="tags">'+chips+'</div>'
-      +'<div class="foot"><a href="'+t.live+'" target="_blank" rel="noopener">Open tool ↗</a></div>'
-      +'<span class="open">↗</span>';
-    g.appendChild(el);
-  });
-  requestAnimationFrame(function(){document.querySelectorAll('.card.reveal').forEach(function(c,i){setTimeout(function(){c.classList.add('in')},i*40)})});
-}
+// reveal on scroll
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el,i){el.style.transitionDelay=((i%4)*60)+'ms';io.observe(el)});
 
-var ROADMAP=[
-{c:'ai',i:'Ph',t:'ATom Photos',d:'Quick background removal and clean-up for product and profile photos.',tags:['Images','Free']},
-{c:'ai',i:'AiD',t:'ATom ID',d:'ID photo maker: passport and visa crops with print-ready sheets.',tags:['Images','Free']},
-{c:'ai',i:'Re',t:'ATom Resume',d:'Clean, ATS-safe resume builder with one-click PDF.',tags:['Career','Free']},
-{c:'ai',i:'Ca',t:'ATom Captions',d:'Caption generator for reels and shorts, tuned per platform.',tags:['Social','Free']},
-{c:'ai',i:'Cl',t:'ATom Clips',d:'Turn long videos into short vertical clips with captions.',tags:['Video','Free']},
-{c:'ai',i:'Fo',t:'ATom Fonts',d:'Browse and preview Google Fonts by pairing and mood.',tags:['Design','Free']},
-{c:'ai',i:'Sc',t:'ATom Screen',d:'Fast screen recorder that runs entirely in the browser.',tags:['Utility','Free']},
-{c:'ai',i:'Pv',t:'ATom Profile',d:'Generate polished profile pictures from any photo.',tags:['Images','Free']},
-{c:'ai',i:'Co',t:'ATom Cover',d:'Cover images sized for every platform in one click.',tags:['Design','Free']},
-{c:'ai',i:'Ra',t:'ATom Rate',d:'Freelance rate calculator with tax and buffer built in.',tags:['Money','Free']},
-{c:'ai',i:'Sg',t:'ATom Script',d:'Screenplay and script formatter that follows industry layout.',tags:['Writing','Free']},
-{c:'ai',i:'Pr',t:'ATom Print',d:'Print shop in the browser: PDFs, posters and ID sheets.',tags:['Utility','Free']},
-{c:'ai',i:'Sk',t:'ATom Skills',d:'A pack of ready-to-use AI agent skills, free to fork.',tags:['AI','Open source']}
-];
-
-var g=document.getElementById('grid');
-ROADMAP.forEach(function(t){
-  var el=document.createElement('article');el.className='card reveal';
-  var chips=t.tags.map(function(x){return '<span>'+esc(x)+'</span>'}).join('');
-  el.innerHTML='<div class="chiprow"><span class="icon">'+t.i+'</span><span class="badge soon">Coming soon</span></div>'
-    +'<h3>'+esc(t.t)+'</h3><p>'+esc(t.d)+'</p>'
-    +'<div class="tags">'+chips+'</div>'
-    +'<div class="foot"><span class="soon">In the works</span></div>';
-  g.appendChild(el);
-});
-
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
-document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
-
-var counts=document.querySelectorAll('[data-count]');
+// animated counters
 var cio=new IntersectionObserver(function(es){es.forEach(function(e){
-  if(!e.isIntersecting)return;cio.unobserve(e.target);
-  var el=e.target,target=+el.dataset.count,start=0,t0=performance.now();
-  function tick(now){var p=Math.min((now-t0)/1200,1);el.textContent=Math.round(start+(target-start)*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick)}
+  if(!e.isIntersecting)return; cio.unobserve(e.target);
+  var el=e.target,target=+el.dataset.count,start=performance.now(),d=1400;
+  function tick(now){var p=Math.min(1,(now-start)/d);el.textContent=Math.round(target*(1-Math.pow(1-p,3))).toLocaleString('en-IN');if(p<1)requestAnimationFrame(tick)}
   requestAnimationFrame(tick);
 })},{threshold:.4});
-counts.forEach(function(el){cio.observe(el)});
+document.querySelectorAll('[data-count]').forEach(function(el){cio.observe(el)});
 
-render();
+// card glow follows cursor
+document.querySelectorAll('.card').forEach(function(c){
+  c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect();
+    c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')});
+});
+
+// category filter
+var btns=document.querySelectorAll('.filters button'),cards=document.querySelectorAll('.grid .card');
+btns.forEach(function(b){b.addEventListener('click',function(){
+  btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+  var f=b.dataset.f;
+  cards.forEach(function(c){var show=(f==='all'||c.dataset.cat===f);c.classList.toggle('hide',!show)});
+})});
 </script>
 
 </body>
