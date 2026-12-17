@@ -10,5 +10,5 @@ Personal portfolio of Abhit Tomar, founder of ProfitAI and MuseaiCodes. Tools, c
 
 ## Links
 
-- Tools: Dayfolio, RaahUPSC, solveCV, awesome-muse-skills, cardshot, fo-mhealth, Metro NCR Navigator, Wallmorph, MuseaiCodes, ProfitAI, India Legal Templates, fo-office
+- Tools: Dayfolio, EditPDF, solveCV, awesome-muse-skills, cardshot, fo-mhealth, Metro NCR Navigator, Wallmorph, MuseaiCodes, ProfitAI, India Legal Templates, fo-office
 - GitHub: https://github.com/aicodedecode
