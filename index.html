@@ -8,7 +8,7 @@
 <meta property="og:title" content="Abhit Tomar — founder & tool builder">
 <meta property="og:description" content="Practical tools built with AI. Apps, agent skills, web tools. Free to use, no subscriptions.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0b0e'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='13' fill='%23e6b450' text-anchor='middle'%3EAT%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0b0e'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='13' fill='%23e6b450' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -118,6 +118,14 @@ section{padding:clamp(72px,10vw,120px) 0}
 .filters button:hover{color:var(--text);border-color:var(--line2)}
 .filters button.on{background:var(--accent);color:#161206;border-color:var(--accent);font-weight:500}
 
+/* suite divider */
+.suite{display:flex;align-items:baseline;gap:14px;margin:34px 0 16px;
+  padding-bottom:12px;border-bottom:1px solid var(--line)}
+.suite span{font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:700;
+  color:var(--accent);letter-spacing:.02em}
+.suite i{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:11px;
+  color:var(--dim);letter-spacing:.8px}
+
 /* tool grid */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
 .card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
@@ -224,7 +232,7 @@ footer .fl a:hover{color:var(--accent)}
   <span class="kick reveal">01 — The library</span>
   <div class="shead">
     <h2 class="reveal">Things I've built<br><i>with AI.</i></h2>
-    <p class="reveal">Free, practical tools that solve everyday problems. Each one shipped end to end: the product, the site, the pipeline.</p>
+    <p class="reveal">Free, practical tools that solve everyday problems. Shipped ones link out live; the next wave builds under Tom Tools.</p>
   </div>
   <div class="filters reveal">
     <button class="on" data-f="all">All tools</button>
@@ -343,9 +351,15 @@ footer .fl a:hover{color:var(--accent)}
       <span class="open">↗</span>
     </article>
 
+  </div>
+
+  <div class="suite reveal"><span>Tom Tools</span><i>powered by profitai.in</i></div>
+
+  <div class="grid" id="tgrid2">
+
     <article class="card reveal" data-cat="util">
       <div class="chiprow"><span class="icon">Pp</span><span class="badge soon">Coming soon</span></div>
-      <h3>Passport Photo Studio</h3>
+      <h3>Tom Photos</h3>
       <p>Passport photos from home. AI swaps the background, sizes your face to official rules and hands you a print-ready sheet.</p>
       <div class="tags"><span>Photos</span><span>AI</span><span>Print</span></div>
       <div class="foot"><span class="soon">In the works</span></div>
@@ -354,7 +368,7 @@ footer .fl a:hover{color:var(--accent)}
 
     <article class="card reveal" data-cat="util">
       <div class="chiprow"><span class="icon">Id</span><span class="badge soon">Coming soon</span></div>
-      <h3>ID Card Studio</h3>
+      <h3>Tom ID</h3>
       <p>Bulk school ID cards straight from a spreadsheet. Photos auto-match, templates are ready-made, output is print-ready.</p>
       <div class="tags"><span>ID cards</span><span>Bulk</span><span>Excel</span></div>
       <div class="foot"><span class="soon">In the works</span></div>
@@ -363,7 +377,7 @@ footer .fl a:hover{color:var(--accent)}
 
     <article class="card reveal" data-cat="ai">
       <div class="chiprow"><span class="icon">Rs</span><span class="badge soon">Coming soon</span></div>
-      <h3>Resume Studio</h3>
+      <h3>Tom Resume</h3>
       <p>Build an ATS-friendly resume with AI, matched to any job description. Cover letters included, PDF and DOCX export, free.</p>
       <div class="tags"><span>Resume</span><span>ATS</span><span>AI</span></div>
       <div class="foot"><span class="soon">In the works</span></div>
@@ -372,7 +386,7 @@ footer .fl a:hover{color:var(--accent)}
 
     <article class="card reveal" data-cat="util">
       <div class="chiprow"><span class="icon">Dc</span><span class="badge soon">Coming soon</span></div>
-      <h3>Desi Captions</h3>
+      <h3>Tom Captions</h3>
       <p>Animated, Reels-style captions in Hindi, Hinglish and 12 more Indian languages. Runs in the browser; your video never leaves your device.</p>
       <div class="tags"><span>Captions</span><span>Reels</span><span>On-device</span></div>
       <div class="foot"><span class="soon">In the works</span></div>
@@ -381,7 +395,7 @@ footer .fl a:hover{color:var(--accent)}
 
     <article class="card reveal" data-cat="ai">
       <div class="chiprow"><span class="icon">Cf</span><span class="badge soon">Coming soon</span></div>
-      <h3>ClipForge AI</h3>
+      <h3>Tom Clips</h3>
       <p>Turn podcasts and long videos into vertical Shorts. AI finds the best moments, follows the speaker and adds Hinglish captions.</p>
       <div class="tags"><span>Video</span><span>Shorts</span><span>AI</span></div>
       <div class="foot"><span class="soon">In the works</span></div>
@@ -390,7 +404,7 @@ footer .fl a:hover{color:var(--accent)}
 
     <article class="card reveal" data-cat="util">
       <div class="chiprow"><span class="icon">Fp</span><span class="badge soon">Coming soon</span></div>
-      <h3>FontPairs</h3>
+      <h3>Tom Fonts</h3>
       <p>Explore Google Fonts, build pairings that work, and design typographic posters. Export PNG, SVG, PDF or ready CSS.</p>
       <div class="tags"><span>Fonts</span><span>Design</span><span>Export</span></div>
       <div class="foot"><span class="soon">In the works</span></div>
@@ -399,7 +413,7 @@ footer .fl a:hover{color:var(--accent)}
 
     <article class="card reveal" data-cat="util">
       <div class="chiprow"><span class="icon">Ct</span><span class="badge soon">Coming soon</span></div>
-      <h3>Capture Studio</h3>
+      <h3>Tom Screen</h3>
       <p>Screen recorder with webcam and mic. Trim, zoom, switch views, annotate and export MP4 or GIF. Recordings stay on your device.</p>
       <div class="tags"><span>Recorder</span><span>Editor</span><span>MP4 / GIF</span></div>
       <div class="foot"><span class="soon">In the works</span></div>
@@ -408,7 +422,7 @@ footer .fl a:hover{color:var(--accent)}
 
     <article class="card reveal" data-cat="util">
       <div class="chiprow"><span class="icon">Ps</span><span class="badge soon">Coming soon</span></div>
-      <h3>ProfileShot</h3>
+      <h3>Tom Profile</h3>
       <p>Turn a selfie into a polished profile picture for any platform. 40+ editable templates and an on-device background remover.</p>
       <div class="tags"><span>Photos</span><span>Templates</span><span>Free</span></div>
       <div class="foot"><span class="soon">In the works</span></div>
@@ -417,7 +431,7 @@ footer .fl a:hover{color:var(--accent)}
 
     <article class="card reveal" data-cat="util">
       <div class="chiprow"><span class="icon">In</span><span class="badge soon">Coming soon</span></div>
-      <h3>Invoice Studio</h3>
+      <h3>Tom Invoice</h3>
       <p>GST invoices, quotations and receipts for freelancers and small businesses. Ready templates, UPI QR, one-click PDF.</p>
       <div class="tags"><span>GST</span><span>Invoices</span><span>UPI</span></div>
       <div class="foot"><span class="soon">In the works</span></div>
@@ -426,7 +440,7 @@ footer .fl a:hover{color:var(--accent)}
 
     <article class="card reveal" data-cat="ai">
       <div class="chiprow"><span class="icon">Pv</span><span class="badge soon">Coming soon</span></div>
-      <h3>PromptVault</h3>
+      <h3>Tom Prompts</h3>
       <p>A curated library of research-backed AI prompts, rewritten for each tool: ChatGPT, Claude, Gemini, Midjourney, Veo and more.</p>
       <div class="tags"><span>Prompts</span><span>AI</span><span>Free</span></div>
       <div class="foot"><span class="soon">In the works</span></div>
@@ -435,7 +449,7 @@ footer .fl a:hover{color:var(--accent)}
 
     <article class="card reveal" data-cat="util">
       <div class="chiprow"><span class="icon">Rc</span><span class="badge soon">Coming soon</span></div>
-      <h3>ReelCover</h3>
+      <h3>Tom Cover</h3>
       <p>On-device AI picks a Reel's best frames and turns them into scroll-stopping covers. 12 templates, background remover, photo editor.</p>
       <div class="tags"><span>Reels</span><span>Covers</span><span>On-device</span></div>
       <div class="foot"><span class="soon">In the works</span></div>
@@ -444,7 +458,7 @@ footer .fl a:hover{color:var(--accent)}
 
     <article class="card reveal" data-cat="util">
       <div class="chiprow"><span class="icon">Rt</span><span class="badge soon">Coming soon</span></div>
-      <h3>RateCard</h3>
+      <h3>Tom Rate</h3>
       <p>Know what to charge for a brand deal. A fair price for any Instagram or YouTube collaboration in 2 minutes, media kit templates included.</p>
       <div class="tags"><span>Creators</span><span>Pricing</span><span>Media kit</span></div>
       <div class="foot"><span class="soon">In the works</span></div>
@@ -453,7 +467,7 @@ footer .fl a:hover{color:var(--accent)}
 
     <article class="card reveal" data-cat="util">
       <div class="chiprow"><span class="icon">Bs</span><span class="badge soon">Coming soon</span></div>
-      <h3>BillSplit</h3>
+      <h3>Tom Split</h3>
       <p>Split any trip or party bill. See who owes whom in the fewest payments, settle over UPI, chase the group on WhatsApp.</p>
       <div class="tags"><span>Bills</span><span>UPI</span><span>WhatsApp</span></div>
       <div class="foot"><span class="soon">In the works</span></div>
@@ -462,7 +476,7 @@ footer .fl a:hover{color:var(--accent)}
 
     <article class="card reveal" data-cat="util">
       <div class="chiprow"><span class="icon">Hf</span><span class="badge soon">Coming soon</span></div>
-      <h3>HandFont</h3>
+      <h3>Tom Script</h3>
       <p>Turn your handwriting into a real font. Print one sheet, write each letter, click a photo and download your own .ttf.</p>
       <div class="tags"><span>Fonts</span><span>Handwriting</span><span>.ttf</span></div>
       <div class="foot"><span class="soon">In the works</span></div>
@@ -471,7 +485,7 @@ footer .fl a:hover{color:var(--accent)}
 
     <article class="card reveal" data-cat="util">
       <div class="chiprow"><span class="icon">Pr</span><span class="badge soon">Coming soon</span></div>
-      <h3>PrintSheet</h3>
+      <h3>Tom Print</h3>
       <p>Aadhaar, PAN or voter ID, front and back on one A4 page at true card size. Photos auto-crop and straighten. Built for xerox shops.</p>
       <div class="tags"><span>Print</span><span>ID cards</span><span>A4</span></div>
       <div class="foot"><span class="soon">In the works</span></div>
@@ -480,7 +494,7 @@ footer .fl a:hover{color:var(--accent)}
 
     <article class="card reveal" data-cat="ai">
       <div class="chiprow"><span class="icon">Ss</span><span class="badge soon">Coming soon</span></div>
-      <h3>SkillShelf</h3>
+      <h3>Tom Skills</h3>
       <p>Claude skills and trusted open-source tools for video editing in one shelf. Sorted by level, with ready packs for reels and YouTube.</p>
       <div class="tags"><span>Claude</span><span>Skills</span><span>Video</span></div>
       <div class="foot"><span class="soon">In the works</span></div>
@@ -574,7 +588,7 @@ document.querySelectorAll('.card').forEach(function(c){
 });
 
 // category filter
-var btns=document.querySelectorAll('.filters button'),cards=document.querySelectorAll('#tgrid .card');
+var btns=document.querySelectorAll('.filters button'),cards=document.querySelectorAll('.grid .card');
 btns.forEach(function(b){b.addEventListener('click',function(){
   btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');
   var f=b.dataset.f;
